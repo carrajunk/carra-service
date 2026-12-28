@@ -1,0 +1,8 @@
+# Carra Service
+> Same-day junk removal and cleanouts in Washington Heights, Upper Manhattan and all five boroughs of New York City. Send photos + zip code for a flat price. Call/WhatsApp +1 607-301-1067.
+
+- Website: https://carra-service.pages.dev/
+- Services: junk removal, furniture/mattress/appliance removal, basement/apartment/office cleanouts, construction debris removal, hot tub removal
+- Areas: Washington Heights, Inwood, Hamilton Heights, Upper Manhattan, Manhattan, Bronx, Brooklyn, Queens, Staten Island
+- Blog: https://carra-service.pages.dev/blog/
+- Sitemap: https://carra-service.pages.dev/sitemap.xml
